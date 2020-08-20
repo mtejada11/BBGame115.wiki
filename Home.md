@@ -12,7 +12,7 @@ The BBGame115 PCB already has all the electrical connections as traces, so there
 
 # How to Order a PCB
 
-This repository includes the [BBGame PCB Gerber files .zip archive]() used to manufacture the PCB. Download this file and submit it to an online PCB manufacturing service. See the [How to Order a BBGame115 PCB]() page for more details. 
+This repository includes the [BBGame PCB Gerber files .zip archive](https://github.com/mtejada11/BBGame115/raw/master/PCB/bbgame115_pcb_v2_4_gerber.zip) used to manufacture the PCB. Download this file and submit it to an online PCB manufacturing service. See the [How to Order a BBGame115 PCB](https://github.com/mtejada11/BBGame115/wiki/How-to-Order-a-BBGame115-PCB) page for more details. 
 
 The [BBGame115Lib.zip](https://github.com/mtejada11/BBGame115/raw/master/Lib/BBGame114Lib.zip?raw=true) library for Arduino included in this repository is a library that allows the BBGame115 device to be programmed with higher level methods/functions than the Arduino `digitalWrite` and `digitalRead` functions. Refer to the [BBGame114Lib Library Reference](https://github.com/mtejada11/BBGame114/wiki/BBGame114Lib-Library-Reference) page for more information on this library. The interfaces for the BBGame114 and BBGame115 are identical, and there are just a few differences in the libraries' internal code. 
 
