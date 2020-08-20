@@ -1,4 +1,4 @@
-This is the list of part needed to build the BBGame115 handheld game. These components can be purchased online from sites such as Amazon, Adafruit, element14 and AliExpress.
+This is the list of parts needed to build the BBGame115 handheld game. These components can be purchased online from sites such as Amazon, Adafruit, element14 and AliExpress.
 
 | Part | Quantity |
 |------|----------|
